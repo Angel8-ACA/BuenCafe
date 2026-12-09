@@ -1,0 +1,7 @@
+# Evita que se listen los archivos de la carpeta
+Options -Indexes
+
+# Estos dos archivos son internos, no deben abrirse desde el navegador
+<FilesMatch "^(config|_bootstrap)\.php$">
+    Require all denied
+</FilesMatch>
